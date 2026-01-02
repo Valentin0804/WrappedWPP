@@ -1,0 +1,616 @@
+/* =========================================
+   1. VARIABLES & RESET
+   ========================================= */
+:root {
+    --bg-color: #121212;
+    --bg-card: #1E1E1E;
+    --primary: #00D4AA;    /* Turquesa vibrante */
+    --secondary: #7C4DFF;  /* Violeta */
+    --accent: #FF5C8D;     /* Rosa */
+    --gold: #FFD700;
+    --silver: #C0C0C0;
+    --bronze: #CD7F32;
+    --text-main: #FFFFFF;
+    --text-muted: rgba(255, 255, 255, 0.7);
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    --max-width: 480px; /* Ancho máximo para vista de escritorio */
+    --header-height: 70px;
+    --nav-height: 80px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: #000; /* Fondo negro fuera de la app */
+    color: var(--text-main);
+    font-family: var(--font-body);
+    overflow: hidden; /* Evita scroll en el body, lo manejamos dentro de la app */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: radial-gradient(circle at 50% 50%, #1a1a2e 0%, #000000 100%);
+}
+
+/* Scrollbar personalizado y sutil */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* =========================================
+   2. PANTALLA DE CARGA
+   ========================================= */
+#loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-color);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+.loading-content {
+    text-align: center;
+    padding: 20px;
+}
+
+.loading-icon {
+    font-size: 4rem;
+    animation: bounce 1.5s infinite;
+    margin-bottom: 20px;
+}
+
+.loading-title {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.loading-bar {
+    width: 200px;
+    height: 4px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 2px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+#loading-progress {
+    width: 50%; /* Animado via JS o CSS */
+    height: 100%;
+    background: var(--primary);
+    animation: loading 2s infinite ease-in-out;
+}
+
+/* =========================================
+   3. APP CONTAINER (Layout Principal)
+   ========================================= */
+.app-container {
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-color);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    opacity: 0; /* Se hace visible via JS */
+    transition: opacity 0.5s ease;
+}
+
+/* Estilo Desktop: Marco de teléfono */
+@media (min-width: 768px) {
+    .app-container {
+        width: var(--max-width);
+        height: 90vh;
+        max-height: 850px;
+        border-radius: 24px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+}
+
+/* =========================================
+   4. HEADER
+   ========================================= */
+.app-header {
+    height: var(--header-height);
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(18, 18, 18, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon i {
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.header-title h1 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.header-title .year {
+    color: var(--primary);
+}
+
+.header-subtitle {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.slide-counter {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.1);
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+/* =========================================
+   5. PROGRESS BARS
+   ========================================= */
+.progress-dots {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 4px 8px;
+    display: flex;
+    gap: 4px;
+    z-index: 101;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--text-main);
+    transition: width 0.3s linear;
+}
+
+.progress-bar.active .progress-fill {
+    width: 100%;
+}
+
+/* =========================================
+   6. SLIDES CONTAINER
+   ========================================= */
+.slides-container {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.slides {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Estilo individual del Slide */
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease;
+    transform: scale(0.95); /* Efecto zoom in al entrar */
+    overflow-y: auto; /* Permite scroll vertical interno si el contenido es largo */
+    overflow-x: hidden;
+    padding: 20px 20px 100px 20px; /* Padding inferior para navegación */
+    -webkit-overflow-scrolling: touch; /* Scroll suave nativo en iOS */
+    touch-action: pan-y;
+    display: flex;
+    flex-direction: column;
+}
+
+.slide.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1);
+    z-index: 10;
+}
+
+.slide-content {
+    margin: auto 0; /* Centrado vertical flexible */
+    width: 100%;
+}
+
+/* =========================================
+   7. COMPONENTES INTERNOS DE SLIDES
+   ========================================= */
+
+/* Tipografía general */
+h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    font-weight: 300;
+}
+
+.number-display {
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, #fff 30%, var(--primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 20px 0;
+}
+
+/* Rankings */
+.ranking-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 55vh; /* Altura máxima para permitir scroll interno */
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.ranking-item {
+    display: flex;
+    align-items: center;
+    background: var(--bg-card);
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: transform 0.2s;
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+}
+
+.ranking-item:nth-child(1) { animation-delay: 0.1s; }
+.ranking-item:nth-child(2) { animation-delay: 0.2s; }
+.ranking-item:nth-child(3) { animation-delay: 0.3s; }
+.ranking-item:nth-child(n+4) { animation-delay: 0.4s; }
+
+.rank-number {
+    font-weight: 700;
+    font-size: 1.2rem;
+    width: 40px;
+    flex-shrink: 0;
+}
+
+.rank-number.gold { color: var(--gold); text-shadow: 0 0 10px rgba(255, 215, 0, 0.3); }
+.rank-number.silver { color: var(--silver); }
+.rank-number.bronze { color: var(--bronze); }
+
+.rank-info {
+    flex: 1;
+    overflow: hidden;
+}
+
+.rank-name {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.rank-stats {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.stat-value {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 5px;
+}
+
+/* Image Slides */
+.image-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.6);
+}
+
+.image-preview-container {
+    width: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 2px solid rgba(255,255,255,0.1);
+    transform: rotate(-2deg);
+    margin: 0 auto;
+}
+
+.image-preview {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Slides de Imagen de Fondo (sobreescritura) */
+.image-slide {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.image-slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.8) 100%);
+    z-index: -1;
+}
+
+/* Utilidades */
+.mt-20 { margin-top: 20px; }
+.mt-30 { margin-top: 30px; }
+.opacity-70 { opacity: 0.7; }
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+    animation: bounce 2s infinite;
+    pointer-events: none;
+    z-index: 20;
+}
+
+/* =========================================
+   8. NAVEGACIÓN
+   ========================================= */
+
+/* Botones Fijos (Escritorio) */
+.fixed-nav-buttons {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none; /* Para que los clicks pasen si no es botón */
+    z-index: 50;
+}
+
+.nav-button {
+    pointer-events: auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+}
+
+.nav-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.nav-button:active {
+    transform: translateY(0);
+}
+
+/* =========================================
+   8. NAVEGACIÓN (Corrección para Scroll)
+   ========================================= */
+
+/* ... (mantén los botones fijos igual) ... */
+
+/* Zonas Táctiles (Móvil) */
+.mobile-tap-zones {
+    position: absolute;
+    top: var(--header-height);
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    /* IMPORTANTE: pointer-events: none permite que los toques 
+       en el hueco del medio pasen al contenido (scroll) */
+    pointer-events: none; 
+    z-index: 40;
+    display: flex;
+    justify-content: space-between; /* Separa las zonas a los extremos */
+}
+
+.tap-zone {
+    height: 100%;
+    width: 20%; /* Solo ocupan el 20% de cada lado */
+    pointer-events: auto; /* Reactivamos los toques solo en los bordes */
+    /* background: rgba(255,0,0,0.1); Descomenta para ver las zonas (debug) */
+}
+
+/* Opcional: Feedback visual al tocar */
+.tap-zone:active {
+    background: radial-gradient(circle at center, rgba(255,255,255,0.1) 0%, transparent 70%);
+}
+
+/* ... (mantén el resto de media queries igual) ... */
+
+/* Hint de Swipe para Móvil */
+.mobile-swipe-hint {
+    position: absolute;
+    bottom: 80px;
+    width: 100%;
+    text-align: center;
+    pointer-events: none;
+    opacity: 0;
+    animation: fadeInOut 4s ease 1s forwards;
+    z-index: 30;
+}
+
+.swipe-icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0,0,0,0.6);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* Ocultar botones de escritorio en móvil para limpieza visual */
+@media (max-width: 768px) {
+    .fixed-nav-buttons {
+        display: none;
+    }
+}
+
+/* Ocultar zonas táctiles en escritorio */
+@media (min-width: 769px) {
+    .mobile-tap-zones, .mobile-swipe-hint {
+        display: none;
+    }
+}
+
+/* =========================================
+   9. ANIMACIONES
+   ========================================= */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0) translateX(-50%); }
+    40% { transform: translateY(-10px) translateX(-50%); }
+    60% { transform: translateY(-5px) translateX(-50%); }
+}
+
+@keyframes bounceSimple {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes loading {
+    0% { transform: translateX(-100%); }
+    50% { transform: translateX(0%); }
+    100% { transform: translateX(100%); }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInOut {
+    0% { opacity: 0; }
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.animate-in {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* =========================================
+   10. AJUSTES ESPECÍFICOS DE ERROR
+   ========================================= */
+.error-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.error-slide h2 { color: var(--accent); }

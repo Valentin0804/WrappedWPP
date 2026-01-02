@@ -1,0 +1,1616 @@
+{
+  "anio": 2025,
+  "resumen": {
+    "totales": 7513,
+    "esteAnio": 4392
+  },
+  "diaMasActivoGrupo": {
+    "diaTop": {
+      "Fecha": "2025-07-20",
+      "Mensajes": 250
+    },
+    "ranking": [
+      {
+        "Fecha": "2025-07-20",
+        "Mensajes": 250
+      },
+      {
+        "Fecha": "2025-05-09",
+        "Mensajes": 226
+      },
+      {
+        "Fecha": "2025-07-15",
+        "Mensajes": 177
+      },
+      {
+        "Fecha": "2025-06-21",
+        "Mensajes": 156
+      },
+      {
+        "Fecha": "2025-07-19",
+        "Mensajes": 143
+      },
+      {
+        "Fecha": "2025-06-22",
+        "Mensajes": 139
+      },
+      {
+        "Fecha": "2025-07-16",
+        "Mensajes": 136
+      },
+      {
+        "Fecha": "2025-10-19",
+        "Mensajes": 113
+      },
+      {
+        "Fecha": "2025-06-16",
+        "Mensajes": 97
+      },
+      {
+        "Fecha": "2025-07-05",
+        "Mensajes": 95
+      },
+      {
+        "Fecha": "2025-04-17",
+        "Mensajes": 92
+      },
+      {
+        "Fecha": "2025-04-19",
+        "Mensajes": 85
+      },
+      {
+        "Fecha": "2025-07-14",
+        "Mensajes": 79
+      },
+      {
+        "Fecha": "2025-04-26",
+        "Mensajes": 73
+      },
+      {
+        "Fecha": "2025-07-10",
+        "Mensajes": 71
+      },
+      {
+        "Fecha": "2025-09-13",
+        "Mensajes": 71
+      },
+      {
+        "Fecha": "2025-04-10",
+        "Mensajes": 69
+      },
+      {
+        "Fecha": "2025-07-17",
+        "Mensajes": 66
+      },
+      {
+        "Fecha": "2025-01-04",
+        "Mensajes": 65
+      },
+      {
+        "Fecha": "2025-05-11",
+        "Mensajes": 65
+      },
+      {
+        "Fecha": "2025-09-06",
+        "Mensajes": 60
+      },
+      {
+        "Fecha": "2025-04-11",
+        "Mensajes": 59
+      },
+      {
+        "Fecha": "2025-10-18",
+        "Mensajes": 59
+      },
+      {
+        "Fecha": "2025-10-17",
+        "Mensajes": 58
+      },
+      {
+        "Fecha": "2025-12-25",
+        "Mensajes": 57
+      },
+      {
+        "Fecha": "2025-02-01",
+        "Mensajes": 55
+      },
+      {
+        "Fecha": "2025-10-15",
+        "Mensajes": 50
+      },
+      {
+        "Fecha": "2025-08-09",
+        "Mensajes": 49
+      },
+      {
+        "Fecha": "2025-11-15",
+        "Mensajes": 47
+      },
+      {
+        "Fecha": "2025-08-23",
+        "Mensajes": 46
+      },
+      {
+        "Fecha": "2025-03-27",
+        "Mensajes": 44
+      },
+      {
+        "Fecha": "2025-08-15",
+        "Mensajes": 44
+      },
+      {
+        "Fecha": "2025-01-12",
+        "Mensajes": 42
+      },
+      {
+        "Fecha": "2025-05-05",
+        "Mensajes": 41
+      },
+      {
+        "Fecha": "2025-07-11",
+        "Mensajes": 40
+      },
+      {
+        "Fecha": "2025-12-07",
+        "Mensajes": 39
+      },
+      {
+        "Fecha": "2025-06-28",
+        "Mensajes": 36
+      },
+      {
+        "Fecha": "2025-04-12",
+        "Mensajes": 35
+      },
+      {
+        "Fecha": "2025-05-10",
+        "Mensajes": 33
+      },
+      {
+        "Fecha": "2025-11-08",
+        "Mensajes": 33
+      },
+      {
+        "Fecha": "2025-08-07",
+        "Mensajes": 32
+      },
+      {
+        "Fecha": "2025-08-04",
+        "Mensajes": 30
+      },
+      {
+        "Fecha": "2025-01-01",
+        "Mensajes": 29
+      },
+      {
+        "Fecha": "2025-03-22",
+        "Mensajes": 29
+      },
+      {
+        "Fecha": "2025-01-16",
+        "Mensajes": 28
+      },
+      {
+        "Fecha": "2025-06-07",
+        "Mensajes": 28
+      },
+      {
+        "Fecha": "2025-10-13",
+        "Mensajes": 27
+      },
+      {
+        "Fecha": "2025-11-29",
+        "Mensajes": 27
+      },
+      {
+        "Fecha": "2025-06-17",
+        "Mensajes": 26
+      },
+      {
+        "Fecha": "2025-11-30",
+        "Mensajes": 26
+      },
+      {
+        "Fecha": "2025-01-03",
+        "Mensajes": 25
+      },
+      {
+        "Fecha": "2025-03-01",
+        "Mensajes": 25
+      },
+      {
+        "Fecha": "2025-10-20",
+        "Mensajes": 25
+      },
+      {
+        "Fecha": "2025-10-14",
+        "Mensajes": 24
+      },
+      {
+        "Fecha": "2025-01-11",
+        "Mensajes": 22
+      },
+      {
+        "Fecha": "2025-06-06",
+        "Mensajes": 22
+      },
+      {
+        "Fecha": "2025-08-31",
+        "Mensajes": 22
+      },
+      {
+        "Fecha": "2025-11-23",
+        "Mensajes": 22
+      },
+      {
+        "Fecha": "2025-04-03",
+        "Mensajes": 21
+      },
+      {
+        "Fecha": "2025-10-12",
+        "Mensajes": 21
+      },
+      {
+        "Fecha": "2025-11-16",
+        "Mensajes": 21
+      },
+      {
+        "Fecha": "2025-12-12",
+        "Mensajes": 21
+      },
+      {
+        "Fecha": "2025-09-30",
+        "Mensajes": 20
+      },
+      {
+        "Fecha": "2025-01-02",
+        "Mensajes": 19
+      },
+      {
+        "Fecha": "2025-04-06",
+        "Mensajes": 19
+      },
+      {
+        "Fecha": "2025-04-22",
+        "Mensajes": 19
+      },
+      {
+        "Fecha": "2025-06-24",
+        "Mensajes": 19
+      },
+      {
+        "Fecha": "2025-10-03",
+        "Mensajes": 19
+      },
+      {
+        "Fecha": "2025-03-28",
+        "Mensajes": 18
+      },
+      {
+        "Fecha": "2025-07-07",
+        "Mensajes": 18
+      },
+      {
+        "Fecha": "2025-08-10",
+        "Mensajes": 18
+      },
+      {
+        "Fecha": "2025-04-20",
+        "Mensajes": 17
+      },
+      {
+        "Fecha": "2025-05-01",
+        "Mensajes": 17
+      },
+      {
+        "Fecha": "2025-05-24",
+        "Mensajes": 17
+      },
+      {
+        "Fecha": "2025-07-24",
+        "Mensajes": 16
+      },
+      {
+        "Fecha": "2025-01-05",
+        "Mensajes": 15
+      },
+      {
+        "Fecha": "2025-07-21",
+        "Mensajes": 15
+      },
+      {
+        "Fecha": "2025-04-04",
+        "Mensajes": 14
+      },
+      {
+        "Fecha": "2025-10-04",
+        "Mensajes": 14
+      },
+      {
+        "Fecha": "2025-10-05",
+        "Mensajes": 14
+      },
+      {
+        "Fecha": "2025-10-29",
+        "Mensajes": 14
+      },
+      {
+        "Fecha": "2025-08-22",
+        "Mensajes": 13
+      },
+      {
+        "Fecha": "2025-04-23",
+        "Mensajes": 12
+      },
+      {
+        "Fecha": "2025-03-29",
+        "Mensajes": 11
+      },
+      {
+        "Fecha": "2025-06-14",
+        "Mensajes": 11
+      },
+      {
+        "Fecha": "2025-06-20",
+        "Mensajes": 11
+      },
+      {
+        "Fecha": "2025-11-04",
+        "Mensajes": 11
+      },
+      {
+        "Fecha": "2025-12-13",
+        "Mensajes": 11
+      },
+      {
+        "Fecha": "2025-12-26",
+        "Mensajes": 11
+      },
+      {
+        "Fecha": "2025-04-05",
+        "Mensajes": 10
+      },
+      {
+        "Fecha": "2025-06-12",
+        "Mensajes": 10
+      },
+      {
+        "Fecha": "2025-10-11",
+        "Mensajes": 10
+      },
+      {
+        "Fecha": "2025-07-26",
+        "Mensajes": 9
+      },
+      {
+        "Fecha": "2025-08-24",
+        "Mensajes": 9
+      },
+      {
+        "Fecha": "2025-09-09",
+        "Mensajes": 9
+      },
+      {
+        "Fecha": "2025-10-25",
+        "Mensajes": 9
+      },
+      {
+        "Fecha": "2025-04-08",
+        "Mensajes": 8
+      },
+      {
+        "Fecha": "2025-06-11",
+        "Mensajes": 8
+      },
+      {
+        "Fecha": "2025-09-07",
+        "Mensajes": 8
+      },
+      {
+        "Fecha": "2025-11-09",
+        "Mensajes": 8
+      },
+      {
+        "Fecha": "2025-12-20",
+        "Mensajes": 8
+      },
+      {
+        "Fecha": "2025-01-25",
+        "Mensajes": 7
+      },
+      {
+        "Fecha": "2025-04-28",
+        "Mensajes": 7
+      },
+      {
+        "Fecha": "2025-05-02",
+        "Mensajes": 7
+      },
+      {
+        "Fecha": "2025-07-27",
+        "Mensajes": 7
+      },
+      {
+        "Fecha": "2025-11-06",
+        "Mensajes": 7
+      },
+      {
+        "Fecha": "2025-01-31",
+        "Mensajes": 6
+      },
+      {
+        "Fecha": "2025-03-30",
+        "Mensajes": 6
+      },
+      {
+        "Fecha": "2025-09-14",
+        "Mensajes": 6
+      },
+      {
+        "Fecha": "2025-11-01",
+        "Mensajes": 6
+      },
+      {
+        "Fecha": "2025-07-12",
+        "Mensajes": 5
+      },
+      {
+        "Fecha": "2025-10-21",
+        "Mensajes": 5
+      },
+      {
+        "Fecha": "2025-10-27",
+        "Mensajes": 5
+      },
+      {
+        "Fecha": "2025-02-09",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-04-13",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-08-03",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-10-09",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-11-24",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-12-08",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-12-17",
+        "Mensajes": 4
+      },
+      {
+        "Fecha": "2025-04-27",
+        "Mensajes": 3
+      },
+      {
+        "Fecha": "2025-08-29",
+        "Mensajes": 3
+      },
+      {
+        "Fecha": "2025-11-13",
+        "Mensajes": 3
+      },
+      {
+        "Fecha": "2025-10-28",
+        "Mensajes": 2
+      },
+      {
+        "Fecha": "2025-11-05",
+        "Mensajes": 2
+      },
+      {
+        "Fecha": "2025-12-02",
+        "Mensajes": 2
+      },
+      {
+        "Fecha": "2025-02-02",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-06-15",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-06-18",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-06-19",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-08-30",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-10-16",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-10-26",
+        "Mensajes": 1
+      },
+      {
+        "Fecha": "2025-12-01",
+        "Mensajes": 1
+      }
+    ]
+  },
+  "diaMasActivoPorPersona": [
+    {
+      "Autor": "Llull",
+      "Fecha": "2025-05-09",
+      "Mensajes": 33
+    },
+    {
+      "Autor": "Euge",
+      "Fecha": "2025-06-16",
+      "Mensajes": 38
+    },
+    {
+      "Autor": "Ana",
+      "Fecha": "2025-07-14",
+      "Mensajes": 27
+    },
+    {
+      "Autor": "Agus",
+      "Fecha": "2025-05-09",
+      "Mensajes": 49
+    },
+    {
+      "Autor": "Biann",
+      "Fecha": "2025-07-20",
+      "Mensajes": 14
+    },
+    {
+      "Autor": "Ing. Nahuel",
+      "Fecha": "2025-05-09",
+      "Mensajes": 61
+    },
+    {
+      "Autor": "Coti",
+      "Fecha": "2025-07-20",
+      "Mensajes": 52
+    },
+    {
+      "Autor": "Valen",
+      "Fecha": "2025-07-19",
+      "Mensajes": 21
+    },
+    {
+      "Autor": "Jesus",
+      "Fecha": "2025-07-19",
+      "Mensajes": 23
+    },
+    {
+      "Autor": "Naza",
+      "Fecha": "2025-07-15",
+      "Mensajes": 74
+    },
+    {
+      "Autor": "Reni",
+      "Fecha": "2025-06-22",
+      "Mensajes": 13
+    },
+    {
+      "Autor": "Flaco Tano",
+      "Fecha": "2025-06-22",
+      "Mensajes": 12
+    },
+    {
+      "Autor": "Alfon",
+      "Fecha": "2025-07-17",
+      "Mensajes": 6
+    },
+    {
+      "Autor": "Nico Liyi",
+      "Fecha": "2025-07-20",
+      "Mensajes": 9
+    }
+  ],
+  "lineaTiempoSemanal": [
+    {
+      "Semana": 1,
+      "Mensajes": 138
+    },
+    {
+      "Semana": 2,
+      "Mensajes": 37
+    },
+    {
+      "Semana": 3,
+      "Mensajes": 70
+    },
+    {
+      "Semana": 4,
+      "Mensajes": 7
+    },
+    {
+      "Semana": 5,
+      "Mensajes": 61
+    },
+    {
+      "Semana": 6,
+      "Mensajes": 1
+    },
+    {
+      "Semana": 7,
+      "Mensajes": 4
+    },
+    {
+      "Semana": 9,
+      "Mensajes": 25
+    },
+    {
+      "Semana": 12,
+      "Mensajes": 29
+    },
+    {
+      "Semana": 13,
+      "Mensajes": 73
+    },
+    {
+      "Semana": 14,
+      "Mensajes": 51
+    },
+    {
+      "Semana": 15,
+      "Mensajes": 190
+    },
+    {
+      "Semana": 16,
+      "Mensajes": 181
+    },
+    {
+      "Semana": 17,
+      "Mensajes": 121
+    },
+    {
+      "Semana": 18,
+      "Mensajes": 34
+    },
+    {
+      "Semana": 19,
+      "Mensajes": 300
+    },
+    {
+      "Semana": 20,
+      "Mensajes": 65
+    },
+    {
+      "Semana": 21,
+      "Mensajes": 17
+    },
+    {
+      "Semana": 23,
+      "Mensajes": 50
+    },
+    {
+      "Semana": 24,
+      "Mensajes": 29
+    },
+    {
+      "Semana": 25,
+      "Mensajes": 293
+    },
+    {
+      "Semana": 26,
+      "Mensajes": 194
+    },
+    {
+      "Semana": 27,
+      "Mensajes": 95
+    },
+    {
+      "Semana": 28,
+      "Mensajes": 134
+    },
+    {
+      "Semana": 29,
+      "Mensajes": 601
+    },
+    {
+      "Semana": 30,
+      "Mensajes": 290
+    },
+    {
+      "Semana": 31,
+      "Mensajes": 7
+    },
+    {
+      "Semana": 32,
+      "Mensajes": 115
+    },
+    {
+      "Semana": 33,
+      "Mensajes": 62
+    },
+    {
+      "Semana": 34,
+      "Mensajes": 59
+    },
+    {
+      "Semana": 35,
+      "Mensajes": 13
+    },
+    {
+      "Semana": 36,
+      "Mensajes": 82
+    },
+    {
+      "Semana": 37,
+      "Mensajes": 88
+    },
+    {
+      "Semana": 38,
+      "Mensajes": 6
+    },
+    {
+      "Semana": 40,
+      "Mensajes": 53
+    },
+    {
+      "Semana": 41,
+      "Mensajes": 28
+    },
+    {
+      "Semana": 42,
+      "Mensajes": 240
+    },
+    {
+      "Semana": 43,
+      "Mensajes": 152
+    },
+    {
+      "Semana": 44,
+      "Mensajes": 28
+    },
+    {
+      "Semana": 45,
+      "Mensajes": 53
+    },
+    {
+      "Semana": 46,
+      "Mensajes": 58
+    },
+    {
+      "Semana": 47,
+      "Mensajes": 21
+    },
+    {
+      "Semana": 48,
+      "Mensajes": 53
+    },
+    {
+      "Semana": 49,
+      "Mensajes": 29
+    },
+    {
+      "Semana": 50,
+      "Mensajes": 75
+    },
+    {
+      "Semana": 51,
+      "Mensajes": 12
+    },
+    {
+      "Semana": 52,
+      "Mensajes": 68
+    }
+  ],
+  "heatmap": [
+    {
+      "fecha": "2025-01-01",
+      "mensajes": 29
+    },
+    {
+      "fecha": "2025-01-02",
+      "mensajes": 19
+    },
+    {
+      "fecha": "2025-01-03",
+      "mensajes": 25
+    },
+    {
+      "fecha": "2025-01-04",
+      "mensajes": 65
+    },
+    {
+      "fecha": "2025-01-05",
+      "mensajes": 15
+    },
+    {
+      "fecha": "2025-01-11",
+      "mensajes": 22
+    },
+    {
+      "fecha": "2025-01-12",
+      "mensajes": 42
+    },
+    {
+      "fecha": "2025-01-16",
+      "mensajes": 28
+    },
+    {
+      "fecha": "2025-01-25",
+      "mensajes": 7
+    },
+    {
+      "fecha": "2025-01-31",
+      "mensajes": 6
+    },
+    {
+      "fecha": "2025-02-01",
+      "mensajes": 55
+    },
+    {
+      "fecha": "2025-02-02",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-02-09",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-03-01",
+      "mensajes": 25
+    },
+    {
+      "fecha": "2025-03-22",
+      "mensajes": 29
+    },
+    {
+      "fecha": "2025-03-27",
+      "mensajes": 44
+    },
+    {
+      "fecha": "2025-03-28",
+      "mensajes": 18
+    },
+    {
+      "fecha": "2025-03-29",
+      "mensajes": 11
+    },
+    {
+      "fecha": "2025-03-30",
+      "mensajes": 6
+    },
+    {
+      "fecha": "2025-04-03",
+      "mensajes": 21
+    },
+    {
+      "fecha": "2025-04-04",
+      "mensajes": 14
+    },
+    {
+      "fecha": "2025-04-05",
+      "mensajes": 10
+    },
+    {
+      "fecha": "2025-04-06",
+      "mensajes": 19
+    },
+    {
+      "fecha": "2025-04-08",
+      "mensajes": 8
+    },
+    {
+      "fecha": "2025-04-10",
+      "mensajes": 69
+    },
+    {
+      "fecha": "2025-04-11",
+      "mensajes": 59
+    },
+    {
+      "fecha": "2025-04-12",
+      "mensajes": 35
+    },
+    {
+      "fecha": "2025-04-13",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-04-17",
+      "mensajes": 92
+    },
+    {
+      "fecha": "2025-04-19",
+      "mensajes": 85
+    },
+    {
+      "fecha": "2025-04-20",
+      "mensajes": 17
+    },
+    {
+      "fecha": "2025-04-22",
+      "mensajes": 19
+    },
+    {
+      "fecha": "2025-04-23",
+      "mensajes": 12
+    },
+    {
+      "fecha": "2025-04-26",
+      "mensajes": 73
+    },
+    {
+      "fecha": "2025-04-27",
+      "mensajes": 3
+    },
+    {
+      "fecha": "2025-04-28",
+      "mensajes": 7
+    },
+    {
+      "fecha": "2025-05-01",
+      "mensajes": 17
+    },
+    {
+      "fecha": "2025-05-02",
+      "mensajes": 7
+    },
+    {
+      "fecha": "2025-05-05",
+      "mensajes": 41
+    },
+    {
+      "fecha": "2025-05-09",
+      "mensajes": 226
+    },
+    {
+      "fecha": "2025-05-10",
+      "mensajes": 33
+    },
+    {
+      "fecha": "2025-05-11",
+      "mensajes": 65
+    },
+    {
+      "fecha": "2025-05-24",
+      "mensajes": 17
+    },
+    {
+      "fecha": "2025-06-06",
+      "mensajes": 22
+    },
+    {
+      "fecha": "2025-06-07",
+      "mensajes": 28
+    },
+    {
+      "fecha": "2025-06-11",
+      "mensajes": 8
+    },
+    {
+      "fecha": "2025-06-12",
+      "mensajes": 10
+    },
+    {
+      "fecha": "2025-06-14",
+      "mensajes": 11
+    },
+    {
+      "fecha": "2025-06-15",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-06-16",
+      "mensajes": 97
+    },
+    {
+      "fecha": "2025-06-17",
+      "mensajes": 26
+    },
+    {
+      "fecha": "2025-06-18",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-06-19",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-06-20",
+      "mensajes": 11
+    },
+    {
+      "fecha": "2025-06-21",
+      "mensajes": 156
+    },
+    {
+      "fecha": "2025-06-22",
+      "mensajes": 139
+    },
+    {
+      "fecha": "2025-06-24",
+      "mensajes": 19
+    },
+    {
+      "fecha": "2025-06-28",
+      "mensajes": 36
+    },
+    {
+      "fecha": "2025-07-05",
+      "mensajes": 95
+    },
+    {
+      "fecha": "2025-07-07",
+      "mensajes": 18
+    },
+    {
+      "fecha": "2025-07-10",
+      "mensajes": 71
+    },
+    {
+      "fecha": "2025-07-11",
+      "mensajes": 40
+    },
+    {
+      "fecha": "2025-07-12",
+      "mensajes": 5
+    },
+    {
+      "fecha": "2025-07-14",
+      "mensajes": 79
+    },
+    {
+      "fecha": "2025-07-15",
+      "mensajes": 177
+    },
+    {
+      "fecha": "2025-07-16",
+      "mensajes": 136
+    },
+    {
+      "fecha": "2025-07-17",
+      "mensajes": 66
+    },
+    {
+      "fecha": "2025-07-19",
+      "mensajes": 143
+    },
+    {
+      "fecha": "2025-07-20",
+      "mensajes": 250
+    },
+    {
+      "fecha": "2025-07-21",
+      "mensajes": 15
+    },
+    {
+      "fecha": "2025-07-24",
+      "mensajes": 16
+    },
+    {
+      "fecha": "2025-07-26",
+      "mensajes": 9
+    },
+    {
+      "fecha": "2025-07-27",
+      "mensajes": 7
+    },
+    {
+      "fecha": "2025-08-03",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-08-04",
+      "mensajes": 30
+    },
+    {
+      "fecha": "2025-08-07",
+      "mensajes": 32
+    },
+    {
+      "fecha": "2025-08-09",
+      "mensajes": 49
+    },
+    {
+      "fecha": "2025-08-10",
+      "mensajes": 18
+    },
+    {
+      "fecha": "2025-08-15",
+      "mensajes": 44
+    },
+    {
+      "fecha": "2025-08-22",
+      "mensajes": 13
+    },
+    {
+      "fecha": "2025-08-23",
+      "mensajes": 46
+    },
+    {
+      "fecha": "2025-08-24",
+      "mensajes": 9
+    },
+    {
+      "fecha": "2025-08-29",
+      "mensajes": 3
+    },
+    {
+      "fecha": "2025-08-30",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-08-31",
+      "mensajes": 22
+    },
+    {
+      "fecha": "2025-09-06",
+      "mensajes": 60
+    },
+    {
+      "fecha": "2025-09-07",
+      "mensajes": 8
+    },
+    {
+      "fecha": "2025-09-09",
+      "mensajes": 9
+    },
+    {
+      "fecha": "2025-09-13",
+      "mensajes": 71
+    },
+    {
+      "fecha": "2025-09-14",
+      "mensajes": 6
+    },
+    {
+      "fecha": "2025-09-30",
+      "mensajes": 20
+    },
+    {
+      "fecha": "2025-10-03",
+      "mensajes": 19
+    },
+    {
+      "fecha": "2025-10-04",
+      "mensajes": 14
+    },
+    {
+      "fecha": "2025-10-05",
+      "mensajes": 14
+    },
+    {
+      "fecha": "2025-10-09",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-10-11",
+      "mensajes": 10
+    },
+    {
+      "fecha": "2025-10-12",
+      "mensajes": 21
+    },
+    {
+      "fecha": "2025-10-13",
+      "mensajes": 27
+    },
+    {
+      "fecha": "2025-10-14",
+      "mensajes": 24
+    },
+    {
+      "fecha": "2025-10-15",
+      "mensajes": 50
+    },
+    {
+      "fecha": "2025-10-16",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-10-17",
+      "mensajes": 58
+    },
+    {
+      "fecha": "2025-10-18",
+      "mensajes": 59
+    },
+    {
+      "fecha": "2025-10-19",
+      "mensajes": 113
+    },
+    {
+      "fecha": "2025-10-20",
+      "mensajes": 25
+    },
+    {
+      "fecha": "2025-10-21",
+      "mensajes": 5
+    },
+    {
+      "fecha": "2025-10-25",
+      "mensajes": 9
+    },
+    {
+      "fecha": "2025-10-26",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-10-27",
+      "mensajes": 5
+    },
+    {
+      "fecha": "2025-10-28",
+      "mensajes": 2
+    },
+    {
+      "fecha": "2025-10-29",
+      "mensajes": 14
+    },
+    {
+      "fecha": "2025-11-01",
+      "mensajes": 6
+    },
+    {
+      "fecha": "2025-11-04",
+      "mensajes": 11
+    },
+    {
+      "fecha": "2025-11-05",
+      "mensajes": 2
+    },
+    {
+      "fecha": "2025-11-06",
+      "mensajes": 7
+    },
+    {
+      "fecha": "2025-11-08",
+      "mensajes": 33
+    },
+    {
+      "fecha": "2025-11-09",
+      "mensajes": 8
+    },
+    {
+      "fecha": "2025-11-13",
+      "mensajes": 3
+    },
+    {
+      "fecha": "2025-11-15",
+      "mensajes": 47
+    },
+    {
+      "fecha": "2025-11-16",
+      "mensajes": 21
+    },
+    {
+      "fecha": "2025-11-23",
+      "mensajes": 22
+    },
+    {
+      "fecha": "2025-11-24",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-11-29",
+      "mensajes": 27
+    },
+    {
+      "fecha": "2025-11-30",
+      "mensajes": 26
+    },
+    {
+      "fecha": "2025-12-01",
+      "mensajes": 1
+    },
+    {
+      "fecha": "2025-12-02",
+      "mensajes": 2
+    },
+    {
+      "fecha": "2025-12-07",
+      "mensajes": 39
+    },
+    {
+      "fecha": "2025-12-08",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-12-12",
+      "mensajes": 21
+    },
+    {
+      "fecha": "2025-12-13",
+      "mensajes": 11
+    },
+    {
+      "fecha": "2025-12-17",
+      "mensajes": 4
+    },
+    {
+      "fecha": "2025-12-20",
+      "mensajes": 8
+    },
+    {
+      "fecha": "2025-12-25",
+      "mensajes": 57
+    },
+    {
+      "fecha": "2025-12-26",
+      "mensajes": 11
+    }
+  ],
+  "racha": {
+    "dias": 11,
+    "mensajes": 393,
+    "inicio": "2025-10-11",
+    "fin": "2025-10-21"
+  },
+  "wrapped": [
+    {
+      "Autor": "Euge",
+      "Mensajes": 734,
+      "Insultos": 11,
+      "Biblias": 0,
+      "Trasnoches": 147,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Llull",
+      "Mensajes": 605,
+      "Insultos": 4,
+      "Biblias": 0,
+      "Trasnoches": 55,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Ing. Nahuel",
+      "Mensajes": 495,
+      "Insultos": 4,
+      "Biblias": 0,
+      "Trasnoches": 71,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Naza",
+      "Mensajes": 431,
+      "Insultos": 1,
+      "Biblias": 0,
+      "Trasnoches": 20,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Coti",
+      "Mensajes": 386,
+      "Insultos": 0,
+      "Biblias": 0,
+      "Trasnoches": 88,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Agus",
+      "Mensajes": 380,
+      "Insultos": 1,
+      "Biblias": 0,
+      "Trasnoches": 92,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Ana",
+      "Mensajes": 334,
+      "Insultos": 0,
+      "Biblias": 0,
+      "Trasnoches": 15,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Jesus",
+      "Mensajes": 316,
+      "Insultos": 2,
+      "Biblias": 0,
+      "Trasnoches": 51,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Valen",
+      "Mensajes": 194,
+      "Insultos": 1,
+      "Biblias": 0,
+      "Trasnoches": 25,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Biann",
+      "Mensajes": 188,
+      "Insultos": 0,
+      "Biblias": 0,
+      "Trasnoches": 48,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Reni",
+      "Mensajes": 163,
+      "Insultos": 1,
+      "Biblias": 0,
+      "Trasnoches": 23,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Flaco Tano",
+      "Mensajes": 112,
+      "Insultos": 2,
+      "Biblias": 0,
+      "Trasnoches": 29,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Alfon",
+      "Mensajes": 28,
+      "Insultos": 0,
+      "Biblias": 0,
+      "Trasnoches": 11,
+      "PalabraTop": "-"
+    },
+    {
+      "Autor": "Nico Liyi",
+      "Mensajes": 26,
+      "Insultos": 0,
+      "Biblias": 0,
+      "Trasnoches": 3,
+      "PalabraTop": "-"
+    }
+  ],
+  "mvp": {
+    "formula": "mensajes*0.75 + juntadas*5 + trasnoches*1.2 - insultos*(-6)",
+    "ranking": [
+      {
+        "Autor": "Euge",
+        "mensajes": 734,
+        "insultos": 11,
+        "trasnoches": 147,
+        "longitud": 10249,
+        "biblias": 0,
+        "juntadas": 17,
+        "Score": 877.9
+      },
+      {
+        "Autor": "Llull",
+        "mensajes": 605,
+        "insultos": 4,
+        "trasnoches": 55,
+        "longitud": 8277,
+        "biblias": 0,
+        "juntadas": 16,
+        "Score": 623.75
+      },
+      {
+        "Autor": "Ing. Nahuel",
+        "mensajes": 495,
+        "insultos": 4,
+        "trasnoches": 71,
+        "longitud": 11373,
+        "biblias": 0,
+        "juntadas": 26,
+        "Score": 610.45
+      },
+      {
+        "Autor": "Coti",
+        "mensajes": 386,
+        "insultos": 0,
+        "trasnoches": 88,
+        "longitud": 5197,
+        "biblias": 0,
+        "juntadas": 18,
+        "Score": 485.1
+      },
+      {
+        "Autor": "Agus",
+        "mensajes": 380,
+        "insultos": 1,
+        "trasnoches": 92,
+        "longitud": 6271,
+        "biblias": 0,
+        "juntadas": 10,
+        "Score": 451.4
+      },
+      {
+        "Autor": "Naza",
+        "mensajes": 431,
+        "insultos": 1,
+        "trasnoches": 20,
+        "longitud": 6367,
+        "biblias": 0,
+        "juntadas": 14,
+        "Score": 423.25
+      },
+      {
+        "Autor": "Jesus",
+        "mensajes": 316,
+        "insultos": 2,
+        "trasnoches": 51,
+        "longitud": 4622,
+        "biblias": 0,
+        "juntadas": 19,
+        "Score": 405.2
+      },
+      {
+        "Autor": "Ana",
+        "mensajes": 334,
+        "insultos": 0,
+        "trasnoches": 15,
+        "longitud": 7008,
+        "biblias": 0,
+        "juntadas": 16,
+        "Score": 348.5
+      },
+      {
+        "Autor": "Valen",
+        "mensajes": 194,
+        "insultos": 1,
+        "trasnoches": 25,
+        "longitud": 4061,
+        "biblias": 0,
+        "juntadas": 19,
+        "Score": 276.5
+      },
+      {
+        "Autor": "Biann",
+        "mensajes": 188,
+        "insultos": 0,
+        "trasnoches": 48,
+        "longitud": 3561,
+        "biblias": 0,
+        "juntadas": 13,
+        "Score": 263.6
+      },
+      {
+        "Autor": "Reni",
+        "mensajes": 163,
+        "insultos": 1,
+        "trasnoches": 23,
+        "longitud": 2376,
+        "biblias": 0,
+        "juntadas": 10,
+        "Score": 205.85
+      },
+      {
+        "Autor": "Flaco Tano",
+        "mensajes": 112,
+        "insultos": 2,
+        "trasnoches": 29,
+        "longitud": 1373,
+        "biblias": 0,
+        "juntadas": 0,
+        "Score": 130.8
+      },
+      {
+        "Autor": "Alfon",
+        "mensajes": 28,
+        "insultos": 0,
+        "trasnoches": 11,
+        "longitud": 528,
+        "biblias": 0,
+        "juntadas": 5,
+        "Score": 59.2
+      },
+      {
+        "Autor": "Nico Liyi",
+        "mensajes": 26,
+        "insultos": 0,
+        "trasnoches": 3,
+        "longitud": 687,
+        "biblias": 0,
+        "juntadas": 2,
+        "Score": 33.1
+      }
+    ]
+  }
+}

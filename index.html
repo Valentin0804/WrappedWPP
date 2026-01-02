@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#1A1A2E">
+    <title>Wrapped WPP 2025 | Tu Año en Mensajes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💬</text></svg>">
+</head>
+<body>
+    <div id="loading">
+        <div class="loading-content">
+            <div class="loading-icon">💬</div>
+            <h2 class="loading-title">Wrapped 2025</h2>
+            <p class="loading-subtitle">Cargando tu año en mensajes...</p>
+            <div class="loading-bar">
+                <div id="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <div class="logo-icon">
+                    <i class="fas fa-comment-dots"></i>
+                </div>
+                <div class="header-title">
+                    <h1>Wrapped <span class="year">2025</span></h1>
+                    <p class="header-subtitle">Tu año en mensajes</p>
+                </div>
+            </div>
+            
+            <div class="slide-counter">
+                <span id="current-slide" class="current">1</span>
+                <span class="separator">/</span>
+                <span id="total-slides" class="total">0</span>
+            </div>
+        </header>
+
+        <div class="slides-container">
+            <div id="slides" class="slides"></div>
+            
+            <div id="progress-container" class="progress-dots"></div>
+            
+            <!-- Botones de navegación fijos -->
+            <div class="fixed-nav-buttons">
+                <button id="btn-prev" class="nav-button prev-button">
+                    <i class="fas fa-chevron-left"></i>
+                    <span class="button-text">Anterior</span>
+                </button>
+                <button id="btn-next" class="nav-button next-button">
+                    <span class="button-text">Siguiente</span>
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Zonas táctiles para móvil -->
+        <div class="mobile-tap-zones">
+            <div class="tap-zone left-tap-zone" id="touch-prev"></div>
+            <div class="tap-zone right-tap-zone" id="touch-next"></div>
+        </div>
+
+        <!-- Indicador de deslizamiento para móvil -->
+        <div class="mobile-swipe-hint">
+            <div class="swipe-icon">
+                <i class="fas fa-chevron-left"></i>
+                <span>Desliza</span>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        // Función para simular progreso de carga
+        function simulateLoading() {
+            let progress = 0;
+            const progressBar = document.getElementById('loading-progress');
+            const loadingText = document.querySelector('.loading-subtitle');
+            const steps = [
+                "Cargando datos de mensajes...",
+                "Procesando estadísticas...",
+                "Generando rankings...",
+                "Preparando visualizaciones...",
+                "¡Listo!"
+            ];
+            let stepIndex = 0;
+            
+            const progressInterval = setInterval(() => {
+                progress += Math.random() * 8 + 3;
+                if (progress > 100) progress = 100;
+                
+                if (progressBar) {
+                    progressBar.style.width = progress + '%';
+                }
+                
+                // Cambiar texto cada 20% de progreso
+                if (progress >= (stepIndex + 1) * 20 && stepIndex < steps.length - 1) {
+                    stepIndex++;
+                    if (loadingText) {
+                        loadingText.textContent = steps[stepIndex];
+                    }
+                }
+                
+                if (progress >= 100) {
+                    clearInterval(progressInterval);
+                }
+            }, 150);
+        }
+        
+        // Iniciar simulación de carga
+        document.addEventListener('DOMContentLoaded', simulateLoading);
+        
+        // Backup: Ocultar pantalla de carga si se queda atascada
+        setTimeout(() => {
+            const loading = document.getElementById('loading');
+            if (loading && loading.style.display !== 'none') {
+                console.log('Backup: Ocultando pantalla de carga');
+                loading.style.opacity = '0';
+                setTimeout(() => {
+                    loading.style.display = 'none';
+                }, 300);
+            }
+        }, 8000);
+    </script>
+</body>
+</html>
